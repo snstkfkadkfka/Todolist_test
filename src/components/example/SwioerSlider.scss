@@ -1,0 +1,12 @@
+.swiper{
+  .swiper-slide{
+    width: 600px;
+    text-align: center;
+    height: 400px;
+    background-color: darkcyan;
+  }
+  
+  .swiper-button-next::after{
+    color: orange;
+  }
+}
